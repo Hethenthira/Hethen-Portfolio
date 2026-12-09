@@ -384,14 +384,6 @@ section {
   border-radius: 5px;
   padding: 3px 8px;
 }
-.project-card:nth-child(2) .project-tags span,.project-card:nth-child(4) .project-tags span {
-  color: #315d89;
-  border-color: rgba(56,107,158,.25);
-}
-.project-card:nth-child(3) .project-tags span,.project-card:nth-child(5) .project-tags span {
-  color: #a44e3d;
-  border-color: rgba(189,96,77,.25);
-}
 .credential-card {
   padding: 20px;
   display: flex;
