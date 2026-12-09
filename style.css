@@ -379,9 +379,9 @@ section {
 }
 .project-tags span {
   font-size: .75rem;
-  color: #26364a;
-  border: 1px solid rgba(38,54,74,.35);
-  background: #eef2f7;
+  color: #f8fafc;
+  border: 1px solid #1b2a41;
+  background: #1b2a41;
   border-radius: 5px;
   padding: 3px 8px;
 }
