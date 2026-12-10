@@ -100,6 +100,14 @@ function App() {
       >
         <i className={`fa-solid ${isMenuOpen ? 'fa-xmark' : 'fa-bars'}`}></i>
       </button>
+      {isMenuOpen && (
+        <button
+          className="nav-backdrop"
+          type="button"
+          aria-label="Close navigation"
+          onClick={() => setIsMenuOpen(false)}
+        />
+      )}
       <nav aria-label="Main navigation">
         <ul className={`nav-links${isMenuOpen ? ' open' : ''}`} id="primary-navigation" onClick={closeMenu}>
           <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#certificates">Credentials</a></li><li><a href="#contact">Contact</a></li>
