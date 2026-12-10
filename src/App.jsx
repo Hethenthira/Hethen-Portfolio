@@ -53,11 +53,11 @@ function App() {
   function openCard(event) {
     if (event.target.closest('a')) return;
 
-    const card = event.target.closest('.panel, .project-card');
+    const card = event.target.closest('.project-card');
     if (!card) return;
 
     const title = card.querySelector('h3')?.textContent;
-    const description = card.querySelector('.project-content > p:not(.project-role), .credential-card p')?.textContent;
+    const description = card.querySelector('.project-content > p:not(.project-role)')?.textContent;
     const tags = Array.from(card.querySelectorAll('.tag, .project-tags span')).map((tag) => tag.textContent);
 
     setActiveCard({ title, description, tags });
