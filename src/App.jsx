@@ -68,8 +68,8 @@ function App() {
 {introStage !== 'hidden' && (
   <div className={`intro-screen${introStage === 'leaving' ? ' leaving' : ''}`} role="status" aria-label="Loading portfolio">
     <div className="intro-content">
-      <p className="intro-monogram">HG<span>.</span></p>
-      <p className="intro-name">Hethen Gokul</p>
+      <p className="intro-monogram">H<span>.</span></p>
+      <p className="intro-name">Hethenthira</p>
       <p className="intro-role">Software Developer <span>·</span> Problem Solver</p>
       <div className="intro-loader" aria-hidden="true"><span></span></div>
       <p className="intro-label">Welcome to my workspace</p>
@@ -89,7 +89,7 @@ function App() {
 )}
 <header className="site-header">
     <div className="container nav-wrap">
-      <a className="brand" href="#home" aria-label="Hethen Gokul home">HG<span>.</span></a>
+      <a className="brand" href="#home" aria-label="Hethenthira home">H<span>.</span></a>
       <button
         className="menu-toggle"
         type="button"
@@ -115,7 +115,7 @@ function App() {
         <h1 className="hero-title scroll-reveal hero-reveal">
           <span className="hero-title-word">Hi,</span>{' '}
           <span className="hero-title-word">I’m</span>{' '}
-          <span className="hero-title-word">Hethen.</span><br />
+          <span className="hero-title-word">Hethenthira.</span><br />
           <span className="hero-title-accent"><span className="hero-title-word">I</span>{' '}<span className="hero-title-word">build</span>{' '}<span className="hero-title-word">with</span>{' '}<span className="hero-title-word">curiosity.</span></span>
         </h1>
         <p className="hero-lede">Entry-level software developer with hands-on project experience in web development, Java, and database systems. Interested in building practical, user-friendly software solutions for businesses and clients while continuously improving technical skills and collaborating effectively with teams.</p>
@@ -198,7 +198,7 @@ function App() {
       <div className="container"><div className="contact-box scroll-reveal"><div><p className="section-kicker">Have a project or opportunity?</p><h2>Let&apos;s connect.</h2><p>I&apos;m open to connecting with people working on software, web, and database projects.</p><div className="contact-details"><a href="mailto:hethengokul@gmail.com"><i className="fa-regular fa-envelope"></i> hethengokul@gmail.com</a><a href="tel:+918190083451"><i className="fa-solid fa-phone"></i> +91 8190083451</a><a href="https://www.linkedin.com/in/hethenthira-a-52136731b" target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-linkedin"></i> LinkedIn profile</a></div></div><div className="social-links" aria-label="Social profiles"><a href="https://github.com/Hethenthira" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i className="fa-brands fa-github"></i></a><a href="https://www.instagram.com/hethen._.gokul" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i></a><a href="https://wa.me/918190083451" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a></div></div></div>
     </section>
   </main>
-  <footer><div className="container footer-inner"><span>© <span>{new Date().getFullYear()}</span> Hethen Gokul</span><span>Designed and built with care.</span></div></footer>
+  <footer><div className="container footer-inner"><span>© <span>{new Date().getFullYear()}</span> Hethenthira</span><span>Designed and built with care.</span></div></footer>
     </>
   );
 }
